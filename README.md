@@ -42,9 +42,9 @@ When I'm not coding or building data systems, I enjoy reading books, video editi
 ![SQL](https://shields.io)
 ![JavaScript](https://shields.io)
 ![TypeScript](https://shields.io)
+![MATLAB](https://shields.io)
 
 #### Hardware, Embedded & EDA Tools
-![MATLAB](https://shields.io)
 ![Verilog](https://shields.io)
 ![SystemVerilog](https://shields.io)
 ![Cadence Virtuoso](https://shields.io)
