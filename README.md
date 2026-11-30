@@ -6,7 +6,7 @@
 
 ### 🚀 About Me
 
-I'm an Electronics & Communication Engineer (B.E. ECE, SSN College of Engineering) passionate about turning raw data, signals, and real-world workflows into reliable software and analytics systems. During my internship at **ISRO (URSC)**, I engineered automated MATLAB computational workflows to process Inter-Satellite Link (ISL) datasets and simulate SNR and path loss, and I also gained hands-on experience optimizing logic and technical documentation at **Sniper Systems and Solutions**.
+I'm an Electronics & Communication Engineer (B.E. ECE, SSN College of Engineering) passionate about turning raw data, signals, and real-world workflows into reliable software and analytics systems. During my internship at **ISRO (URSC)**, I engineered automated MATLAB computational workflows to process Inter-Satellite Link (ISL) datasets and simulate SNR and path loss and Link budget.
 
 My focus is on building high-integrity data pipelines, computer vision and OCR workflows, and practical end-to-end applications while actively sharpening my data structures and algorithms on LeetCode, GeeksforGeeks, and HackerRank.
 
@@ -36,25 +36,39 @@ When I'm not coding or building data systems, I enjoy reading books, video editi
 ### 🛠️ Technical Skillset
 
 #### Languages & Core CS
-![Python](https://img.shields.io/badge/Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Python](https://shields.io)
+![C++](https://shields.io)
+![C](https://shields.io)
+![SQL](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+
+#### Hardware, Embedded & EDA Tools
+![MATLAB](https://shields.io)
+![Verilog](https://shields.io)
+![SystemVerilog](https://shields.io)
+![Cadence Virtuoso](https://shields.io)
+![Xilinx Design Tools](https://shields.io)
+![Keil uVision](https://shields.io)
+![KiCad](https://shields.io)
+![LTspice](https://shields.io)
+![Arduino](https://shields.io)
+![Raspberry Pi](https://shields.io)
+![STM32](https://shields.io)
+![ESP32](https://shields.io)
 
 #### Data, Backend & AI
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Apache Kafka](https://shields.io)
+![Redis](https://shields.io)
+![Flask](https://shields.io)
+![Node.js](https://shields.io)
 
 #### Web, Mobile & DevOps
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![React Native](https://shields.io)
+![Next.js](https://shields.io)
+![Docker](https://shields.io)
+![Linux](https://shields.io)
+![Git](https://shields.io)
+![AWS](https://shields.io)
