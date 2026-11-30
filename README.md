@@ -40,11 +40,3 @@ When I'm not coding or building data systems, I enjoy reading books, video editi
 * **Data, Backend & AI:** `MongoDB` • `PostgreSQL` • `Apache Kafka` • `Redis` • `Flask` • `Node.js`
 * **Web, Mobile & DevOps:** `React Native` • `Next.js` • `Docker` • `Linux` • `Git` • `AWS`
 
-<p align="left">
-  <img src="https://jsdelivr.net" alt="React Native" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Next.js" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Docker" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Linux" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Git" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="AWS" width="40" height="40"/>
-</p>
