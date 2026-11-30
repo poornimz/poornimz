@@ -35,37 +35,11 @@ When I'm not coding or building data systems, I enjoy reading books, video editi
 
 ### 🛠️ Technical Skillset
 
-#### Languages & Core CS
-<p align="left">
-  <img src="https://jsdelivr.net" alt="Python 3" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="C++" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="C" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="SQL" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="JavaScript" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="TypeScript" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="MATLAB" width="40" height="40"/>
-</p>
+* **Languages & Core CS:** `Python 3` • `C++` • `C` • `SQL` • `JavaScript` • `TypeScript` • `MATLAB`
+* **Hardware, Embedded & EDA Tools:** `Verilog` • `SystemVerilog` • `Cadence Virtuoso` • `Xilinx Design Tools` • `Keil µVision` • `KiCad` • `LTspice` • `Arduino` • `Raspberry Pi` • `STM32` • `ESP32`
+* **Data, Backend & AI:** `MongoDB` • `PostgreSQL` • `Apache Kafka` • `Redis` • `Flask` • `Node.js`
+* **Web, Mobile & DevOps:** `React Native` • `Next.js` • `Docker` • `Linux` • `Git` • `AWS`
 
-#### Hardware, Embedded & EDA Tools
-<p align="left">
-  <img src="https://jsdelivr.net" alt="Arduino" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Raspberry Pi" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Embedded C / STM32 / ESP32" width="40" height="40"/>
-</p>
-
-`Verilog` • `SystemVerilog` • `Cadence Virtuoso` • `Xilinx Design Tools` • `Keil µVision` • `KiCad` • `LTspice` • `STM32` • `ESP32`
-
-#### Data, Backend & AI
-<p align="left">
-  <img src="https://jsdelivr.net" alt="MongoDB" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Apache Kafka" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Redis" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Flask" width="40" height="40"/>
-  <img src="https://jsdelivr.net" alt="Node.js" width="40" height="40"/>
-</p>
-
-#### Web, Mobile & DevOps
 <p align="left">
   <img src="https://jsdelivr.net" alt="React Native" width="40" height="40"/>
   <img src="https://jsdelivr.net" alt="Next.js" width="40" height="40"/>
