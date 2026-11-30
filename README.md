@@ -1,6 +1,6 @@
 ### Hi there, I'm Poornima Devi M 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&width=620&lines=Electronics+%26+Communication+Engineer;Data+%26+AI+Pipeline+Builder;MATLAB%2C+Python+%26+SQL+Problem+Solver)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&width=620&lines=Electronics+%26+Communication+Engineer;Researching%2C+Python+%26+Problem+Solver)](https://git.io/typing-svg)
 
 ---
 
