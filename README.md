@@ -36,39 +36,41 @@ When I'm not coding or building data systems, I enjoy reading books, video editi
 ### 🛠️ Technical Skillset
 
 #### Languages & Core CS
-![Python](https://shields.io)
-![C++](https://shields.io)
-![C](https://shields.io)
-![SQL](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![MATLAB](https://shields.io)
+<p align="left">
+  <img src="https://jsdelivr.net" alt="Python 3" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="C++" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="C" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="SQL" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="JavaScript" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="TypeScript" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="MATLAB" width="40" height="40"/>
+</p>
 
 #### Hardware, Embedded & EDA Tools
-![Verilog](https://shields.io)
-![SystemVerilog](https://shields.io)
-![Cadence Virtuoso](https://shields.io)
-![Xilinx Design Tools](https://shields.io)
-![Keil uVision](https://shields.io)
-![KiCad](https://shields.io)
-![LTspice](https://shields.io)
-![Arduino](https://shields.io)
-![Raspberry Pi](https://shields.io)
-![STM32](https://shields.io)
-![ESP32](https://shields.io)
+<p align="left">
+  <img src="https://jsdelivr.net" alt="Arduino" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Raspberry Pi" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Embedded C / STM32 / ESP32" width="40" height="40"/>
+</p>
+
+`Verilog` • `SystemVerilog` • `Cadence Virtuoso` • `Xilinx Design Tools` • `Keil µVision` • `KiCad` • `LTspice` • `STM32` • `ESP32`
 
 #### Data, Backend & AI
-![MongoDB](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Apache Kafka](https://shields.io)
-![Redis](https://shields.io)
-![Flask](https://shields.io)
-![Node.js](https://shields.io)
+<p align="left">
+  <img src="https://jsdelivr.net" alt="MongoDB" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="PostgreSQL" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Apache Kafka" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Redis" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Flask" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Node.js" width="40" height="40"/>
+</p>
 
 #### Web, Mobile & DevOps
-![React Native](https://shields.io)
-![Next.js](https://shields.io)
-![Docker](https://shields.io)
-![Linux](https://shields.io)
-![Git](https://shields.io)
-![AWS](https://shields.io)
+<p align="left">
+  <img src="https://jsdelivr.net" alt="React Native" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Next.js" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Docker" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Linux" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Git" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="AWS" width="40" height="40"/>
+</p>
