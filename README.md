@@ -26,10 +26,7 @@ When I'm not coding or building data systems, I enjoy reading books, video editi
 
 ---
 
-### 🌱 Currently Learning
 
-* **Data Engineering & Pipelines**: ETL/ELT workflows, dimensional data modeling, SQL/NoSQL databases, and streaming/distributed systems.
-* **AI Engineering & Cloud**: Practical AI/LLM integrations, containerization with Docker, CI/CD with GitHub Actions, and cloud fundamentals.
 
 ---
 
